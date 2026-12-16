@@ -1,0 +1,85 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="paBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FBFF"/>
+      <stop offset="1" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <linearGradient id="paBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" rx="28" fill="url(#paBg)"/>
+  <circle cx="120" cy="110" r="90" fill="#DBEAFE" fill-opacity="0.5"/>
+  <circle cx="690" cy="400" r="110" fill="#E0F2FE" fill-opacity="0.65"/>
+
+  <!-- Web Ordering Browser Mockup (Left) -->
+  <rect x="42" y="54" width="490" height="378" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="42" y="54" width="490" height="38" rx="20" fill="#F8FAFC"/>
+  <rect x="42" y="76" width="490" height="16" fill="#F8FAFC"/>
+  <circle cx="68" cy="73" r="5" fill="#0F172A"/>
+  <circle cx="85" cy="73" r="5" fill="#2563EB"/>
+  <circle cx="102" cy="73" r="5" fill="#CBD5E1"/>
+  <rect x="170" y="64" width="210" height="18" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="275" y="77" font-family="sans-serif" font-size="10" fill="#64748B" text-anchor="middle">order.pesanantar.id</text>
+
+  <!-- Hero Banner inside Web App -->
+  <rect x="64" y="110" width="446" height="82" rx="14" fill="url(#paBlue)"/>
+  <text x="86" y="142" font-family="sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">Pesan Antar Online UMKM</text>
+  <text x="86" y="164" font-family="sans-serif" font-size="11" fill="#DBEAFE">Order langsung tanpa potongan komisi aplikasi</text>
+  <rect x="386" y="132" width="104" height="34" rx="17" fill="#FFFFFF"/>
+  <text x="438" y="153" font-family="sans-serif" font-size="11" font-weight="bold" fill="#2563EB" text-anchor="middle">Pesan Sekarang</text>
+
+  <!-- 3 Dish Cards -->
+  <rect x="64" y="212" width="138" height="196" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="76" y="224" width="114" height="84" rx="10" fill="#FEF3C7"/>
+  <circle cx="133" cy="266" r="26" fill="#F59E0B" fill-opacity="0.85"/>
+  <text x="76" y="330" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0F172A">Ayam Bakar</text>
+  <text x="76" y="348" font-family="sans-serif" font-size="11" font-weight="bold" fill="#2563EB">Rp 22.000</text>
+  <rect x="76" y="366" width="114" height="28" rx="8" fill="#0F172A"/>
+  <text x="133" y="384" font-family="sans-serif" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">+ Tambah</text>
+
+  <rect x="218" y="212" width="138" height="196" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="230" y="224" width="114" height="84" rx="10" fill="#ECFDF5"/>
+  <circle cx="287" cy="266" r="26" fill="#10B981" fill-opacity="0.8"/>
+  <text x="230" y="330" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0F172A">Soto Ayam</text>
+  <text x="230" y="348" font-family="sans-serif" font-size="11" font-weight="bold" fill="#2563EB">Rp 18.000</text>
+  <rect x="230" y="366" width="114" height="28" rx="8" fill="#2563EB"/>
+  <text x="287" y="384" font-family="sans-serif" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">+ Tambah</text>
+
+  <rect x="372" y="212" width="138" height="196" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="384" y="224" width="114" height="84" rx="10" fill="#EFF6FF"/>
+  <circle cx="441" cy="266" r="26" fill="#38BDF8" fill-opacity="0.85"/>
+  <text x="384" y="330" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0F172A">Es Jeruk</text>
+  <text x="384" y="348" font-family="sans-serif" font-size="11" font-weight="bold" fill="#2563EB">Rp 6.000</text>
+  <rect x="384" y="366" width="114" height="28" rx="8" fill="#0F172A"/>
+  <text x="441" y="384" font-family="sans-serif" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">+ Tambah</text>
+
+  <!-- Courier Mobile Tracker Phone (Right) -->
+  <rect x="556" y="76" width="202" height="370" rx="28" fill="#FFFFFF" stroke="#0F172A" stroke-width="4"/>
+  <rect x="630" y="88" width="54" height="6" rx="3" fill="#CBD5E1"/>
+
+  <!-- Mini Map -->
+  <rect x="572" y="108" width="170" height="128" rx="14" fill="#EFF6FF"/>
+  <path d="M590 212 C620 185, 655 190, 718 136" stroke="#2563EB" stroke-width="4" stroke-dasharray="6 4" stroke-linecap="round"/>
+  <circle cx="590" cy="212" r="8" fill="#0F172A"/>
+  <circle cx="718" cy="136" r="10" fill="#2563EB"/>
+  <circle cx="718" cy="136" r="4" fill="#FFFFFF"/>
+
+  <!-- Delivery Status Steps -->
+  <text x="574" y="262" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0F172A">Status Pengiriman</text>
+
+  <rect x="572" y="276" width="170" height="42" rx="10" fill="#ECFDF5"/>
+  <circle cx="590" cy="297" r="7" fill="#10B981"/>
+  <text x="606" y="295" font-family="sans-serif" font-size="10" font-weight="bold" fill="#0F172A">Sedang dimasak</text>
+  <text x="606" y="309" font-family="sans-serif" font-size="9" fill="#059669">Selesai</text>
+
+  <rect x="572" y="328" width="170" height="42" rx="10" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <circle cx="590" cy="349" r="7" fill="#2563EB"/>
+  <text x="606" y="347" font-family="sans-serif" font-size="10" font-weight="bold" fill="#0F172A">Diantar ke alamat</text>
+  <text x="606" y="361" font-family="sans-serif" font-size="9" fill="#2563EB">Kurir: Budi (5 mnt)</text>
+
+  <rect x="572" y="384" width="170" height="36" rx="10" fill="url(#paBlue)"/>
+  <text x="657" y="406" font-family="sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Total Rp 46.000 · Realtime</text>
+</svg>

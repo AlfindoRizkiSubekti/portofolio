@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "hazeglow": {
+      "source": "hazeglow/hazeglow",
+      "commit": "e130cc4b54c3aa74cb55d9d33c3c72d86c428ed2",
+      "sourceType": "github",
+      "skillPath": "skills/hazeglow/SKILL.md",
+      "computedHash": "5953fe3be861f4135f7cd05a40e3b59178426abfabedc1fada34a3c9cf8a2ec4"
+    }
+  }
+}
